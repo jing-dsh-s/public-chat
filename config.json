@@ -1,0 +1,6 @@
+{
+  "accounts": [
+    { "id": "A", "password": "000000" },
+    { "id": "B", "password": "111111" }
+  ]
+}
